@@ -87,7 +87,6 @@ I also investigated duplicate Match_ID values because the same ID can appear on 
 - Python
 - Pandas
 - NumPy
-- Matplotlib
 - Scikit-learn
 - Jupyter Notebook
 - Microsoft Excel
